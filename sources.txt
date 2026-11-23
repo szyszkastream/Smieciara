@@ -1,1 +1,5 @@
 C:\projekty\Smieciara\src\pl\smieciara\Main.java
+C:\projekty\Smieciara\src\pl\smieciara\core\Config.java
+C:\projekty\Smieciara\src\pl\smieciara\core\GameLoop.java
+C:\projekty\Smieciara\src\pl\smieciara\core\GamePanel.java
+C:\projekty\Smieciara\src\pl\smieciara\core\GameState.java

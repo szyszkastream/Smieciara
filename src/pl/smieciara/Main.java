@@ -6,6 +6,9 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 
+import pl.smieciara.core.GameLoop;
+import pl.smieciara.core.GamePanel;
+
 
 
 public class Main {
@@ -21,13 +24,14 @@ public class Main {
         okno.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         okno.setResizable(false);
 
-        JPanel panel = new JPanel();
-        panel.setPreferredSize(new Dimension(1280,720));
-        panel.setBackground(new Color(200, 230, 255));
+        GamePanel panel = new GamePanel();
         okno.add(panel);
 
         okno.pack();
         okno.setLocationRelativeTo(null);
         okno.setVisible(true);
+        panel.requestFocusInWindow();
+
+        new GameLoop(panel).start();
     }
 }
