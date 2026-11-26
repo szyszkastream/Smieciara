@@ -3,3 +3,8 @@ C:\projekty\Smieciara\src\pl\smieciara\core\Config.java
 C:\projekty\Smieciara\src\pl\smieciara\core\GameLoop.java
 C:\projekty\Smieciara\src\pl\smieciara\core\GamePanel.java
 C:\projekty\Smieciara\src\pl\smieciara\core\GameState.java
+C:\projekty\Smieciara\src\pl\smieciara\model\ScoreBoard.java
+C:\projekty\Smieciara\src\pl\smieciara\ui\Hud.java
+C:\projekty\Smieciara\src\pl\smieciara\ui\InfoOverlay.java
+C:\projekty\Smieciara\src\pl\smieciara\ui\MenuOverlay.java
+C:\projekty\Smieciara\src\pl\smieciara\util\Tekst.java

@@ -43,8 +43,7 @@ public class GameLoop implements Runnable{
             panel.aktualizuj(dt);
             panel.repaint();
 
-            if(Config.TEST_OPOZNIENIE_MS > 0)
-            {
+            if(Config.TEST_OPOZNIENIE_MS > 0){
                 uspij(Config.TEST_OPOZNIENIE_MS);
             }
 
